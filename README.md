@@ -1,2 +1,30 @@
-# simple-chatbot-api
-A lightweight, beginner-friendly chatbot template built with Python and Flask. Includes a REST API, MIT License, documentation, and a clean project structure for learning, customization, and open-source collaboration.
+# Simple Chatbot Template
+
+A minimal Flask chatbot suitable for publishing on GitHub.
+
+## Run
+
+``` bash
+pip install -r requirements.txt
+python app.py
+```
+
+Then POST to `/chat`:
+
+``` json
+{"message":"Hello"}
+```
+
+Response:
+
+``` json
+{"reply":"You said: Hello"}
+```
+
+## Suggested repository structure
+
+-   app.py
+-   requirements.txt
+-   LICENSE
+-   README.md
+-   .gitignore
